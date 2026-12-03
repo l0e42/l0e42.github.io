@@ -1,8 +1,7 @@
 // Shows the PDF referenced by every .pdf-viewer[data-src] element.
-// Pages are drawn with PDF.js, which works the same on desktop and phones
-// (phone browsers can't show a PDF inside an iframe, and built-in desktop
-// viewers behave differently from browser to browser).
-// If PDF.js can't run (e.g. the page was opened straight from disk), fall back to an iframe + link.
+// Desktop: the browser's own PDF viewer in an iframe.
+// Phones/tablets (which can't show a PDF inside a page): pages drawn with PDF.js,
+// falling back to an iframe + link if PDF.js can't load.
 (function () {
 	var PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
 	var viewers = document.querySelectorAll(".pdf-viewer[data-src]");
@@ -73,9 +72,14 @@
 			.catch(function () { showIframe(el, src); });
 	}
 
+	// Desktop browsers with a built-in PDF viewer get that viewer (toolbar, zoom, search, print).
+	// Phones/tablets can't show a PDF inside a page, so they get the PDF.js pages instead.
+	var touch = window.matchMedia && matchMedia("(pointer: coarse)").matches;
+	var nativeViewer = navigator.pdfViewerEnabled !== false && !touch;
+
 	viewers.forEach(function (el) {
 		var src = el.dataset.src;
-		if (location.protocol === "file:") showIframe(el, src);
+		if (location.protocol === "file:" || nativeViewer) showIframe(el, src);
 		else renderWithPdfJs(el, src);
 	});
 })();
