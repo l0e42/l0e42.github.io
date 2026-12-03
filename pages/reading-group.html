@@ -1,61 +1,34 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
-	<!-- fonts -->
-	<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
-	<!-- Import favicons -->
-	<link rel="icon" type="image/x-icon" href="../resources/favicon.ico"/>
-	<!-- include compass css translation -->
-	<link href="../resources/style.css" rel="stylesheet" type="text/css" />
-	<!-- import icons -->
-	<script src="https://unpkg.com/ionicons@4.2.4/dist/ionicons.js"></script>
-<title>Ellie's homepage</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reading Group – Elli Anastasiadi</title>
+<link rel="icon" type="image/x-icon" href="../resources/favicon.ico">
+<link href="../resources/style.css" rel="stylesheet" type="text/css">
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </head>
-
 <body>
-
 <div id="container">
 <header id="site-header">
 	<div class="header-container">
-		 <img class="avatar" src="../resources/photo.jpg" alt="Photo of Elli Anastasiadi">
-    		<div class="header-text">
-      			<h1>Elli Anastasiadi</h1>
-      				Assistant professor at <a href="https://www.en.aau.dk/">Aalborg University</a>,<br>
-     				 <a href="https://www.cs.aau.dk/">Department of Computer Science</a>
-   			</div>
- 	   <nav id="nav">
-			<center>
-				<ul class="gap social nav-tiles">
-					<li class="icon-email tile"><a href= "../index.html"><ion-icon name="home"></ion-icon><br>Home</a></li>
-					<li class="icon-pages tile"><a href="teaching.html"><ion-icon name="albums"></ion-icon><br>Teaching</a></li>
-					<li class="icon-transcript tile"><a href="publications.html"><ion-icon name="school"></ion-icon><br>Publications</a></li>
-					<li class="icon-resume tile"><a href= "CV.html"><ion-icon name="document"></ion-icon><br>CV</a></li>
-				</ul>
-			</center>
-		</nav>
-    </div>
+		<img class="avatar" src="../resources/photo.jpg" alt="Photo of Elli Anastasiadi">
+		<div class="header-text">
+			<h1>Elli Anastasiadi</h1>
+			<div class="affil">Assistant Professor, <a href="https://www.cs.aau.dk/">Department of Computer Science</a>, <a href="https://www.en.aau.dk/">Aalborg University</a></div>
+		</div>
+	</div>
+	<nav id="nav" aria-label="Main">
+		<ul>
+			<li class="nav-home"><a href="../index.html"><ion-icon name="home" aria-hidden="true"></ion-icon><span>Home</span></a></li>
+			<li class="nav-teaching"><a href="teaching.html" aria-current="page"><ion-icon name="library" aria-hidden="true"></ion-icon><span>Teaching</span></a></li>
+			<li class="nav-pubs"><a href="publications.html"><ion-icon name="school" aria-hidden="true"></ion-icon><span>Publications</span></a></li>
+			<li class="nav-cv"><a href="CV.html"><ion-icon name="document-text" aria-hidden="true"></ion-icon><span>CV</span></a></li>
+		</ul>
+	</nav>
 </header>
-<div id="content">
-
-<style type="text/css">
-	table {
-		border-collapse: collapse;
-		border-spacing: 0;
-		border: solid 1px #aaa999;
-	}
-	table tr th, tr td {
-		border: solid 1px #aaa999;
-		padding: 5px 10px;
-	}
-</style>
-
-</head>
-
-<body>
+<main id="content">
 
 <h3>Reading group on Automata, Logics, and Infinite Games</h3>
 
@@ -91,52 +64,18 @@ The following books offer suplementary material in several topics, which are ava
 <li>N. Immerman: Descriptive Complexity, Springer Graduate Texts in Computer Science, 1999. <p>The science of descriptive complexity studies systematicaly how the expressive power of various logics affects the necessary computational power for solving their satisfiability. This book provides and overview of the most interesting results in the interplay between logic, expresivity, and complexity. The book is available for download as a PDF <a href="https://people.cs.umass.edu/~immerman/book/ch0_1_2.pdf">here</a>. <p/></li> 
 </ul>
 <h3>Schedule:</h3>
+<div class="table-wrap">
 <table>
-	<tr>
-		<th>When</th>
-		<th>What</th>
-		<th>Who</th>
-	</tr>
-	<tr>
-		<td>29 - 9 - 2023</td>
-		<td> Introduction to the course, notation, and preliminaries.</td>
-		<td>Elli</td>
-	</tr>
-	<tr>
-		<td>20 - 10 - 2023</td>
-		<td> Chapter 1: Omega-Automata</td>
-		<td>Hooman</td>
-	</tr>
-	<tr>
-	<td>3 - 11 - 2023</td>
-		<td> Chapter 2: Infinite Games</td>
-		<td>Stephan</td>
-	</tr>
-	<td>10 - 11 - 2023</td>
-		<td> Chapter 3: Determinization of B&#252chi-Automata</td>
-		<td>Nick</td>
-	</tr>
-	<td>24 - 11 - 2023</td>
-		<td> Chapter 4: Complementation of B&#252chi Automata Using Alternation</td>
-		<td>Tobias</td>
-	</tr>
-	<td>1 - 12 - 2023</td>
-		<td> Chapter 6: Memoryless Determinacy of Parity Games</td>
-		<td>Sarbojit</td>
-	</tr>
-	<td>26 - 1 - 2024</td>
-		<td> Chapter 9: Alternating Tree Automata</td>
-		<td>Fredrik</td>
-	</tr>
-	</tr>
-	<td>16 - 2 - 2024</td>
-		<td> Chapters 10-11: Modal &mu;-Calculus</td>
-		<td>Elli</td>
-	</tr>
-	<td>1 - 3 - 2024</td>
-		<td> Chapter 14: Expressive Power of MSO and Modal &mu;-Calculus</td>
-		<td>Samuel</td>
-	</tr>
+	<tr><th>When</th><th>What</th><th>Who</th></tr>
+	<tr><td>29 Sep 2023</td><td>Introduction to the course, notation, and preliminaries</td><td>Elli</td></tr>
+	<tr><td>20 Oct 2023</td><td>Chapter 1: Omega-Automata</td><td>Hooman</td></tr>
+	<tr><td>3 Nov 2023</td><td>Chapter 2: Infinite Games</td><td>Stephan</td></tr>
+	<tr><td>10 Nov 2023</td><td>Chapter 3: Determinization of B&uuml;chi Automata</td><td>Nick</td></tr>
+	<tr><td>24 Nov 2023</td><td>Chapter 4: Complementation of B&uuml;chi Automata Using Alternation</td><td>Tobias</td></tr>
+	<tr><td>1 Dec 2023</td><td>Chapter 6: Memoryless Determinacy of Parity Games</td><td>Sarbojit</td></tr>
+	<tr><td>26 Jan 2024</td><td>Chapter 9: Alternating Tree Automata</td><td>Fredrik</td></tr>
+	<tr><td>16 Feb 2024</td><td>Chapters 10&ndash;11: Modal &mu;-Calculus</td><td>Elli</td></tr>
+	<tr><td>1 Mar 2024</td><td>Chapter 14: Expressive Power of MSO and Modal &mu;-Calculus</td><td>Samuel</td></tr>
 	<!--<tr>
 		<td>2021-03-02</td>
 		<td><a href="https://oxford.universitypressscholarship.com/view/10.1093/acprof:oso/9780199233212.001.0001/acprof-9780199233212-chapter-3">Chapter 3</a> - Insights and Algorithms</td>
@@ -260,6 +199,9 @@ The following books offer suplementary material in several topics, which are ava
 -->
 </table>
 </div>
+</main>
+</div>
+<script src="../resources/site.js"></script>
 </body>
 </html>
 

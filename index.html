@@ -1,105 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
-	<!-- fonts -->
-	<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
-	<!-- Import favicons -->
-	<link rel="icon" type="image/x-icon" href="resources/favicon.ico"/>
-	<!-- include compass css translation -->
-	<link href="resources/style.css" rel="stylesheet" type="text/css" />
-	<!-- import icons -->
-	<script src="https://unpkg.com/ionicons@4.2.4/dist/ionicons.js"></script>
-<title>Ellie's homepage</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elli Anastasiadi</title>
+<link rel="icon" type="image/x-icon" href="resources/favicon.ico">
+<link href="resources/style.css" rel="stylesheet" type="text/css">
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </head>
-
 <body>
-
 <div id="container">
 <header id="site-header">
 	<div class="header-container">
-		 <img class="avatar" src="resources/photo.jpg" alt="Photo of Elli Anastasiadi">
-    		<div class="header-text">
-      			<h1>Elli Anastasiadi</h1>
-      				Assistant professor at <a href="https://www.en.aau.dk/">Aalborg University</a>,<br>
-     				 <a href="https://www.cs.aau.dk/">Department of Computer Science</a>
-   			</div>
- 	   <nav id="nav">
-				<ul class="gap social nav-tiles">
-					<li class="icon-email tile"><a href= "index.html"><ion-icon name="home"></ion-icon><br>Home</a></li>
-					<li class="icon-pages tile"><a href="pages/teaching.html"><ion-icon name="albums"></ion-icon><br>Teaching</a></li>
-					<li class="icon-transcript tile"><a href="pages/publications.html"><ion-icon name="school"></ion-icon><br>Publications</a></li>
-					<li class="icon-resume tile"><a href= "pages/CV.html"><ion-icon name="document"></ion-icon><br>CV</a></li>
-				</ul>
-		</nav>
-    </div>
-</header>
-
-
-<div class="content" id="content">
-	<h3>About</h3>
-		<p>I am interested in <span id="spin"></span></p>
-		<p> Since October 2024 I am an assistant professor at the <a href="https://www.cs.aau.dk/">Department of Computer Science</a> at <a href="https://www.en.aau.dk/">Aalborg University</a>! I am a member of the  <a href="https://www.cs.aau.dk/research/deis-distributed-embedded-and-intelligent-systems">DEIS</a> group. 
-         Before this, from October 2022, I was a postdoc at the <a href="http://www.it.uu.se/first?lang=en">Department of Information Technology</a> at <a href="http://www.uu.se/en/">Uppsala University</a>. I worked mostly with Parosh Abdulla and the algorithmic program verification group. 
-		 I finished my PhD at Reykjavik University in October 2022, under the supervision of Luca Aceto and Anna Ingolfsdottir. 
-	     Before Iceland, I lived in sunny Greece, where I finished my masters in applied mathematics in <a href="https://www.ntua.gr/en/">National Technical University of Athens</a> 
-     	 under the supervision
-		 of professors Aris Pagourtzis and Stathis Zachos.  </p>
-		<div id="News">
-			<h3>News</h3>
-			<ul class="inner listOfNews"> 
-				<li> Feb 2026: The project grant Hyperlogics: Expressiveness, Monitorability and Tools <a href="https://island.is/en/o/rannis/news/allocation-from-the-icelandic-research-fund-for-the-financial-year-2026">(H.-Lo)</a>, that I am a co-PI of, has recieved funding by the Icelandic Research Fund!</li>
-				<li> Dec 2025: I was invited to give a talk at the <a href="http://panhellenic-logic-symposium.org/15/"> 15th Panhellenic Logic Symposium</a>, that will take place in Athens, Greece in July. Please consider submitting!</li>
-				<span id="dots"></span>
-				<span id="more">
-					<li>I am an invited speaker at the <a href="https://www.concurrency-theory.org/events/trends/2024/">Workshop on Trends in Concurrency Theory</a>, that will take place in Calgary, Canada in September, as a part of CONFEST 2024!</li>
-					<li>I was a co-organiser of the <a href="https://logic-mentoring-workshop.github.io/csl24/">10th and 11th Logic Mentoring Workshop</a>, colocated with the 32nd CSL and the 40th LICS conferences, held in Naples and Singapore!</li>
-					<li>My project, "Runtime and Equational Verification of Concurent Systems" was awarded a PhD grant from the Reykjavik 
-						University <a href="https://en.ru.is/research/ru-research-fund/">research fund</a> :).
-						Check it out <a href="resources/RANNIS.pdf">here.</a></li></span> 
-						<button id="myBtn" class="button button1" type="button" onclick="myFunction()">
-					 		Show older news 
-				        </button>
-			</ul>
-			<div id="contact">
-				<h3>Contact</h3>
-				<p>
-				<b>Office:</b> Room 1.2.57, Cassiopeia, Selma Lagerl&oslash;fs Vej 300, 9220 Aalborg <br />
-				<b>E-mail:</b> <a href="mailto:ellia-SPAMTRAP@cs.aau.dk">ellia [-at-] cs.aau.dk</a><br />
-				<b>Phone:</b> +45- 42257702
-				<br /><br />
-				<b>Postal Address:</b><br />
-				Aalborg University<br />
-				Department of Computer Science<br />
-					Selma Lagerl&oslash;fs Vej 300, 9220 Aalborg<br />
-					Denmark<br />
-				</p>
-			</div>
+		<img class="avatar" src="resources/photo.jpg" alt="Photo of Elli Anastasiadi">
+		<div class="header-text">
+			<h1>Elli Anastasiadi</h1>
+			<div class="affil">Assistant Professor, <a href="https://www.cs.aau.dk/">Department of Computer Science</a>, <a href="https://www.en.aau.dk/">Aalborg University</a></div>
 		</div>
 	</div>
+	<nav id="nav" aria-label="Main">
+		<ul>
+			<li class="nav-home"><a href="index.html" aria-current="page"><ion-icon name="home" aria-hidden="true"></ion-icon><span>Home</span></a></li>
+			<li class="nav-teaching"><a href="pages/teaching.html"><ion-icon name="library" aria-hidden="true"></ion-icon><span>Teaching</span></a></li>
+			<li class="nav-pubs"><a href="pages/publications.html"><ion-icon name="school" aria-hidden="true"></ion-icon><span>Publications</span></a></li>
+			<li class="nav-cv"><a href="pages/CV.html"><ion-icon name="document-text" aria-hidden="true"></ion-icon><span>CV</span></a></li>
+		</ul>
+	</nav>
+</header>
+
+<main id="content">
+	<p class="lead">I am interested in <span id="spin"></span>.</p>
+	<p>Since October 2024 I am an assistant professor at the <a href="https://www.cs.aau.dk/">Department of Computer Science</a> at <a href="https://www.en.aau.dk/">Aalborg University</a>, where I am a member of the <a href="https://www.cs.aau.dk/research/deis-distributed-embedded-and-intelligent-systems">DEIS</a> group.
+	From October 2022, I was a postdoc at the <a href="http://www.it.uu.se/first?lang=en">Department of Information Technology</a> at <a href="http://www.uu.se/en/">Uppsala University</a>, working mostly with Parosh Abdulla and the algorithmic program verification group.
+	I finished my PhD at Reykjavik University in October 2022, under the supervision of Luca Aceto and Anna Ing&oacute;lfsd&oacute;ttir.
+	Before Iceland, I lived in sunny Greece, where I finished my master's in applied mathematics at the <a href="https://www.ntua.gr/en/">National Technical University of Athens</a> under the supervision of professors Aris Pagourtzis and Stathis Zachos.</p>
+
+	<h3>News</h3>
+	<ul class="news" id="news">
+		<li><span class="date">Feb 2026:</span> The project grant <i>Hyperlogics: Expressiveness, Monitorability and Tools</i> <a href="https://island.is/en/o/rannis/news/allocation-from-the-icelandic-research-fund-for-the-financial-year-2026">(H.-Lo)</a>, of which I am a co-PI, has received funding from the Icelandic Research Fund!</li>
+		<li><span class="date">Dec 2025:</span> I was invited to give a talk at the <a href="http://panhellenic-logic-symposium.org/15/">15th Panhellenic Logic Symposium</a>, which will take place in Athens, Greece in July. Please consider submitting!</li>
+		<li class="older">I was an invited speaker at the <a href="https://www.concurrency-theory.org/events/trends/2024/">Workshop on Trends in Concurrency Theory</a> in Calgary, Canada, as a part of CONFEST 2024.</li>
+		<li class="older">I was a co-organiser of the <a href="https://logic-mentoring-workshop.github.io/csl24/">10th and 11th Logic Mentoring Workshop</a>, co-located with the 32nd CSL and the 40th LICS conferences, held in Naples and Singapore.</li>
+		<li class="older">My project, "Runtime and Equational Verification of Concurrent Systems" was awarded a PhD grant from the Reykjavik University <a href="https://en.ru.is/research/ru-research-fund/">research fund</a>. Check it out <a href="resources/RANNIS.pdf">here</a>.</li>
+	</ul>
+	<button id="newsBtn" class="button" type="button" aria-controls="news" aria-expanded="false">Show older news</button>
+
+	<h3>Contact</h3>
+	<dl class="contact-grid">
+		<dt>Office</dt><dd>Room 1.2.57, Cassiopeia, Selma Lagerl&oslash;fs Vej 300, 9220 Aalborg</dd>
+		<dt>E-mail</dt><dd><a href="mailto:ellia-SPAMTRAP@cs.aau.dk">ellia [at] cs.aau.dk</a></dd>
+		<dt>Phone</dt><dd>+45 42257702</dd>
+		<dt>Profiles</dt><dd><a href="https://dblp.org/pid/236/5180.html">DBLP</a> &middot; <a href="https://orcid.org/0000-0001-7526-9256">ORCID</a></dd>
+		<dt>Postal address</dt><dd>Aalborg University, Department of Computer Science<br>Selma Lagerl&oslash;fs Vej 300, 9220 Aalborg, Denmark</dd>
+	</dl>
+</main>
 </div>
 <script>
-function myFunction() {
-
-  const more = document.getElementById("more");
-  const btn = document.getElementById("myBtn");
-
-  more.classList.toggle("show");
-
-  if(more.classList.contains("show")){
-    btn.innerHTML = "Read less";
-  } else {
-    btn.innerHTML = "Show older news";
-  }
-
-}
+document.getElementById("newsBtn").addEventListener("click", function () {
+	var list = document.getElementById("news");
+	var open = list.classList.toggle("expanded");
+	this.setAttribute("aria-expanded", open);
+	this.textContent = open ? "Show less" : "Show older news";
+});
 </script>
-
-
-
-
-
+<script src="resources/site.js"></script>
 </body>
 </html>
-

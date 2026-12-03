@@ -1,55 +1,47 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
-	<!-- fonts -->
-	<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
-	<!-- Import favicons -->
-	<link rel="icon" type="image/x-icon" href="../resources/favicon.ico"/>
-	<!-- include compass css translation -->
-	<link href="../resources/style.css" rel="stylesheet" type="text/css" />
-	<!-- import icons -->
-	<script src="https://unpkg.com/ionicons@4.2.4/dist/ionicons.js"></script>
-<title>Ellie's homepage</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV – Elli Anastasiadi</title>
+<link rel="icon" type="image/x-icon" href="../resources/favicon.ico">
+<link href="../resources/style.css" rel="stylesheet" type="text/css">
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </head>
-
 <body>
-
 <div id="container">
 <header id="site-header">
-	<header id="site-header">
 	<div class="header-container">
-		 <img class="avatar" src="../resources/photo.jpg" alt="Photo of Elli Anastasiadi">
-    		<div class="header-text">
-      			<h1>Elli Anastasiadi</h1>
-      				Assistant professor at <a href="https://www.en.aau.dk/">Aalborg University</a>,<br>
-     				 <a href="https://www.cs.aau.dk/">Department of Computer Science</a>
-   			</div>
- 	   <nav id="nav">
-			<center>
-				<ul class="gap social nav-tiles">
-					<li class="icon-email tile"><a href= "../index.html"><ion-icon name="home"></ion-icon><br>Home</a></li>
-					<li class="icon-pages tile"><a href="teaching.html"><ion-icon name="albums"></ion-icon><br>Teaching</a></li>
-					<li class="icon-transcript tile"><a href="publications.html"><ion-icon name="school"></ion-icon><br>Publications</a></li>
-					<li class="icon-resume tile"><a href= "CV.html"><ion-icon name="document"></ion-icon><br>CV</a></li>
-				</ul>
-			</center>
-		</nav>
-    </div>
-</header>
-	<div id="content">
-		<div class="cv-container">
-			<iframe
-				src="../resources/Curriculum_Vitae_elli.pdf"
-				width="100%"
-				height="900px"
-				style="border: none;">
-			</iframe>
+		<img class="avatar" src="../resources/photo.jpg" alt="Photo of Elli Anastasiadi">
+		<div class="header-text">
+			<h1>Elli Anastasiadi</h1>
+			<div class="affil">Assistant Professor, <a href="https://www.cs.aau.dk/">Department of Computer Science</a>, <a href="https://www.en.aau.dk/">Aalborg University</a></div>
 		</div>
 	</div>
-</div>
+	<nav id="nav" aria-label="Main">
+		<ul>
+			<li class="nav-home"><a href="../index.html"><ion-icon name="home" aria-hidden="true"></ion-icon><span>Home</span></a></li>
+			<li class="nav-teaching"><a href="teaching.html"><ion-icon name="library" aria-hidden="true"></ion-icon><span>Teaching</span></a></li>
+			<li class="nav-pubs"><a href="publications.html"><ion-icon name="school" aria-hidden="true"></ion-icon><span>Publications</span></a></li>
+			<li class="nav-cv"><a href="CV.html" aria-current="page"><ion-icon name="document-text" aria-hidden="true"></ion-icon><span>CV</span></a></li>
+		</ul>
+	</nav>
+</header>
 
+<main id="content">
+	<div class="pdf-actions">
+		<a class="button" href="../resources/Curriculum_Vitae_elli.pdf" target="_blank" rel="noopener">Open PDF</a>
+		<a class="button" href="../resources/Curriculum_Vitae_elli.pdf" download>Download</a>
+	</div>
+	<!-- resources/pdf-viewer.js draws this PDF with PDF.js so it works on desktop and phones.
+	     Set data-src to change the document. -->
+	<div class="pdf-viewer" data-src="../resources/Curriculum_Vitae_elli.pdf">
+		<p class="pdf-status">Loading CV&hellip;</p>
+	</div>
+</main>
+</div>
+<script src="../resources/pdf-viewer.js"></script>
+<script src="../resources/site.js"></script>
 </body>
 </html>

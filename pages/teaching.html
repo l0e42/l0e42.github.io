@@ -1,84 +1,160 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="UTF-8">
-	<!-- fonts -->
-	<link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
-	<!-- Import favicons -->
-	<link rel="icon" type="image/x-icon" href="../resources/favicon.ico"/>
-	<!-- include compass css translation -->
-	<link href="../resources/style.css" rel="stylesheet" type="text/css" />
-	<!-- import icons -->
-	<script src="https://unpkg.com/ionicons@4.2.4/dist/ionicons.js"></script>
-<title>Ellie's homepage</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teaching – Elli Anastasiadi</title>
+<link rel="icon" type="image/x-icon" href="../resources/favicon.ico">
+<link href="../resources/style.css" rel="stylesheet" type="text/css">
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </head>
-
 <body>
-
 <div id="container">
 <header id="site-header">
 	<div class="header-container">
-		 <img class="avatar" src="../resources/photo.jpg" alt="Photo of Elli Anastasiadi">
-    		<div class="header-text">
-      			<h1>Elli Anastasiadi</h1>
-      				Assistant professor at <a href="https://www.en.aau.dk/">Aalborg University</a>,<br>
-     				 <a href="https://www.cs.aau.dk/">Department of Computer Science</a>
-   			</div>
- 	   <nav id="nav">
-			<center>
-				<ul class="gap social nav-tiles">
-					<li class="icon-email tile"><a href= "../index.html"><ion-icon name="home"></ion-icon><br>Home</a></li>
-					<li class="icon-pages tile"><a href="teaching.html"><ion-icon name="albums"></ion-icon><br>Teaching</a></li>
-					<li class="icon-transcript tile"><a href="publications.html"><ion-icon name="school"></ion-icon><br>Publications</a></li>
-					<li class="icon-resume tile"><a href= "CV.html"><ion-icon name="document"></ion-icon><br>CV</a></li>
-				</ul>
-			</center>
-		</nav>
-    </div>
-</header>
-	<div id="content">
-		<div class="liststyle">
-				<h3><img src="../resources/aau_logo.png" style="width:35px;height:40px;"> &nbsp Aalborg University</h3>
-					<ul class="liststyle"> 
-						<li> Modeling and Verification, Spring 2026 (with Kim Guldstrand Larsen). </li>
-						<li> Distributed Systems, Autumn 2025 (joint course in 4 masters programs). </li>
-						<li> PBL supervisions on various semesters, contact me if you would like me to be your supervisor. </li>
-					</ul>
-
-				<h3><img src="../resources/uu-logo.png" style="width:35px;height:35px;"> &nbsp Uppsala University</h3>
-					<ul class="liststyle"> 
-						<li> I'm organizing a <a href="reading-group.html">PhD course/reading group</a> on the book <i>Automata, Logics, and Infinite Games</i> - Autumn 2023-Spring 2024 </li>
-						<li> Real-Time Systems - Autumn 2022 & 2023 - Guest lectures on timed automata, temporal logics, and verification </li>
-					</ul>
-				
-				<h3><img src="../resources/hr-logo.png" style="width:35px;height:35px;"> &nbsp Reykjavik University</h3>
-					<ul class="liststyle"> 
-						<li> Theory of computation - Autumn 2021 </li>
-						<li> Real-Time Models - Summer 2021 </li>
-						<li> Modeling and Verification - Spring 2021 </li>
-						<li> Logic in Computer Science (taught every two years) - Spring 2020 </li>
-					</ul>
-
-				<h2>Teaching assistant</h2>
-					<ul class="liststyle"> 
-						<li> Theory of computation - Autumn 2020 & 2019 </li>
-						<li> Real-Time Models - Summer 2019 & 2022 </li>
-						<li> Modeling and Verification - 2020 & 2019 </li>
-					</ul>
-				<h3><img src="../resources/NTUA.png" style="width:30px;height:30px;">&nbsp National Technical Univercity of Athens</h3>
-					<ul class="liststyle"> 
-						<li> Fundamentals of Computer Science: Dep. of Electrical Engineering and Dep. of Applied mathematics - Autumn & Spring 2018 </li>
-					        <li> Discrete Mathematics I. Dep of Electrical Engineering Autumn 2018  </li>
-					        <li> Introduction to Programming (C/C++). Dep of Electrical Engineering Autumn 2018 & 2017  </li>
-					</ul>
-			</div>
+		<img class="avatar" src="../resources/photo.jpg" alt="Photo of Elli Anastasiadi">
+		<div class="header-text">
+			<h1>Elli Anastasiadi</h1>
+			<div class="affil">Assistant Professor, <a href="https://www.cs.aau.dk/">Department of Computer Science</a>, <a href="https://www.en.aau.dk/">Aalborg University</a></div>
+		</div>
 	</div>
-	  
-</div>
+	<nav id="nav" aria-label="Main">
+		<ul>
+			<li class="nav-home"><a href="../index.html"><ion-icon name="home" aria-hidden="true"></ion-icon><span>Home</span></a></li>
+			<li class="nav-teaching"><a href="teaching.html" aria-current="page"><ion-icon name="library" aria-hidden="true"></ion-icon><span>Teaching</span></a></li>
+			<li class="nav-pubs"><a href="publications.html"><ion-icon name="school" aria-hidden="true"></ion-icon><span>Publications</span></a></li>
+			<li class="nav-cv"><a href="CV.html"><ion-icon name="document-text" aria-hidden="true"></ion-icon><span>CV</span></a></li>
+		</ul>
+	</nav>
+</header>
 
+<main id="content">
+	<p class="note"><b>Students at AAU:</b> I supervise PBL projects on various semesters. If you are interested in formal methods, logic, or verification and would like me as your supervisor, feel free to <a href="mailto:ellia-SPAMTRAP@cs.aau.dk">get in touch</a>.</p>
+
+	<section class="inst-block">
+		<h3 class="inst"><img src="../resources/aau_logo.png" alt=""><span>Aalborg University</span><span class="inst-years">2024 &ndash; present</span></h3>
+		<ul class="course-list">
+			<li class="course">
+				<span class="term">Autumn 2026</span>
+				<div>
+					<div class="course-title">Syntax and Semantics</div>
+					<div class="course-meta">DAT3 &middot; BSc Computer Science</div>
+				</div>
+			</li>
+			<li class="course">
+				<span class="term">Autumn 2025, 2026</span>
+				<div>
+					<div class="course-title">Distributed Systems</div>
+					<div class="course-meta">Joint course across four master's programmes</div>
+				</div>
+			</li>
+			<li class="course">
+				<span class="term">Spring 2026</span>
+				<div>
+					<div class="course-title">Modeling and Verification</div>
+					<div class="course-meta">Co-taught with Kim Guldstrand Larsen</div>
+				</div>
+			</li>
+			<li class="course">
+				<span class="term">Ongoing</span>
+				<div>
+					<div class="course-title">PBL project supervision</div>
+					<div class="course-meta">Student projects on various semesters</div>
+				</div>
+			</li>
+		</ul>
+	</section>
+
+	<section class="inst-block">
+		<h3 class="inst"><img src="../resources/uu-logo.png" alt=""><span>Uppsala University</span><span class="inst-years">2022 &ndash; 2024</span></h3>
+		<ul class="course-list">
+			<li class="course">
+				<span class="term">2023 &ndash; 2024</span>
+				<div>
+					<div class="course-title"><a href="reading-group.html">Automata, Logics, and Infinite Games</a></div>
+					<div class="course-meta">Organiser &middot; PhD course / reading group, Autumn 2023 &ndash; Spring 2024</div>
+				</div>
+			</li>
+			<li class="course">
+				<span class="term">Autumn 2022, 2023</span>
+				<div>
+					<div class="course-title">Real-Time Systems</div>
+					<div class="course-meta">Guest lectures on timed automata, temporal logics, and verification</div>
+				</div>
+			</li>
+		</ul>
+	</section>
+
+	<section class="inst-block">
+		<h3 class="inst"><img src="../resources/hr-logo.png" alt=""><span>Reykjavik University</span><span class="inst-years">2019 &ndash; 2022</span></h3>
+		<h4 class="role">Lecturer</h4>
+		<ul class="course-list">
+			<li class="course">
+				<span class="term">Autumn 2021</span>
+				<div><div class="course-title">Theory of Computation</div></div>
+			</li>
+			<li class="course">
+				<span class="term">Summer 2021</span>
+				<div><div class="course-title">Real-Time Models</div></div>
+			</li>
+			<li class="course">
+				<span class="term">Spring 2021</span>
+				<div><div class="course-title">Modeling and Verification</div></div>
+			</li>
+			<li class="course">
+				<span class="term">Spring 2020</span>
+				<div>
+					<div class="course-title">Logic in Computer Science</div>
+					<div class="course-meta">Offered every two years</div>
+				</div>
+			</li>
+		</ul>
+		<h4 class="role">Teaching assistant</h4>
+		<ul class="course-list">
+			<li class="course">
+				<span class="term">Autumn 2019, 2020</span>
+				<div><div class="course-title">Theory of Computation</div></div>
+			</li>
+			<li class="course">
+				<span class="term">Summer 2019, 2022</span>
+				<div><div class="course-title">Real-Time Models</div></div>
+			</li>
+			<li class="course">
+				<span class="term">2019, 2020</span>
+				<div><div class="course-title">Modeling and Verification</div></div>
+			</li>
+		</ul>
+	</section>
+
+	<section class="inst-block">
+		<h3 class="inst"><img src="../resources/NTUA.png" alt=""><span>National Technical University of Athens</span><span class="inst-years">2017 &ndash; 2018</span></h3>
+		<ul class="course-list">
+			<li class="course">
+				<span class="term">Autumn 2018</span>
+				<div>
+					<div class="course-title">Discrete Mathematics I</div>
+					<div class="course-meta">School of Electrical and Computer Engineering</div>
+				</div>
+			</li>
+			<li class="course">
+				<span class="term">2018</span>
+				<div>
+					<div class="course-title">Fundamentals of Computer Science</div>
+					<div class="course-meta">Autumn &amp; Spring &middot; Electrical Engineering and Applied Mathematics</div>
+				</div>
+			</li>
+			<li class="course">
+				<span class="term">Autumn 2017, 2018</span>
+				<div>
+					<div class="course-title">Introduction to Programming (C/C++)</div>
+					<div class="course-meta">School of Electrical and Computer Engineering</div>
+				</div>
+			</li>
+		</ul>
+	</section>
+</main>
+</div>
+<script src="../resources/site.js"></script>
 </body>
 </html>
-
